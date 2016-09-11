@@ -1,7 +1,7 @@
 Welcome to the samurai wiki!
 
-## picture types/places
-### background images
+## Image types & places
+### Background images
 Background images, spanning the full page width, are maintained through the `_data/covers.yml` file.
 
 ```
@@ -29,7 +29,7 @@ The corresponding page should now display the assigned image as the backdrop.
 
 
 ### Galleries
-Pages can have multiple pictures assigned through the `page` variable `gallery:`, 
+Pages can have multiple images assigned through the `page` variable `gallery:`, 
 which will then be displayed on the page within a gallery
 
 ```
@@ -43,6 +43,6 @@ gallery:
 ```
 
 
-## Adding new pictures
+## Adding new images
 Image previews need to be generated locally with (jekyll-responsive_image).
 Shout out to @lenada to add them for you. Once a picture and its preview versions are in the repository they can be referenced as described above
