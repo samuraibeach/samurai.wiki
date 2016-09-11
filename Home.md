@@ -2,7 +2,7 @@ Welcome to the samurai wiki!
 
 ## picture types/places
 ### background images
-Background images spanning the full page with are maintained through the `_data/covers.yml` file.
+Background images, spanning the full page width, are maintained through the `_data/covers.yml` file.
 
 ```
 - classname: "bgimage-activities"
@@ -25,7 +25,7 @@ title: About Samurai Beach Bungalows
 coverpicture: bgimage-activities
 ---
 ```
-And the corresponding page should now display the assigned image as the backdrop.
+The corresponding page should now display the assigned image as the backdrop.
 
 
 ### Galleries
